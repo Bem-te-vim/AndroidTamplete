@@ -1,0 +1,4 @@
+//**
+here you can put your models used on the retrofit
+you need use "@SerializedName" on the variables
+**//
